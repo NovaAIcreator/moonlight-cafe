@@ -1,0 +1,6 @@
+{
+  "name": "Moon Light Cafe",
+  "description": "Moon Light Cafe (MLC Cafe) — cozy moonlit ambience with warm chandelier lighting, handcrafted shakes, pizzas, burgers, sandwiches, Maggi, and Indo-Chinese favorites. Open daily 8:00 AM to 8:00 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
